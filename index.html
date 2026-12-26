@@ -2,77 +2,229 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UniSpace | منصتي الجامعية</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f2f5fa;
-      color: #17233c;
-    }
-    header {
-      background: #142b50;
-      color: white;
-      padding: 25px 20px;
-      text-align: center;
-    }
-    main {
-      max-width: 650px;
-      margin: 35px auto;
-      padding: 20px;
-    }
-    .welcome {
-      background: white;
-      padding: 25px;
-      border-radius: 16px;
-      box-shadow: 0 4px 18px #0000000c;
-    }
-    .welcome h2 { color: #1769aa; }
-    .features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-top: 20px;
-    }
-    .feature {
-      background: white;
-      padding: 20px 10px;
-      border-radius: 12px;
-      text-align: center;
-    }
-    footer {
-      text-align: center;
-      color: #718096;
-      padding: 25px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniSpace - المنصة الجامعية</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1c2940;
+}
+
+header {
+  background: #142b50;
+  color: white;
+  padding: 25px 20px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header p {
+  color: #c7d5e9;
+  margin-top: 8px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 22px 16px 40px;
+}
+
+.welcome {
+  background: linear-gradient(120deg,#183d70,#2474ad);
+  color: white;
+  border-radius: 18px;
+  padding: 25px 20px;
+  margin-bottom: 22px;
+}
+
+.welcome h2 {
+  margin-bottom: 12px;
+  font-size: 23px;
+}
+
+.welcome p {
+  color: #e2edfa;
+  line-height: 1.8;
+}
+
+.section-title {
+  margin: 25px 0 15px;
+  font-size: 19px;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 19px 12px;
+  box-shadow: 0 3px 12px #142b500c;
+}
+
+.card .emoji {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.menu button {
+  border: none;
+  background: white;
+  color: #25466c;
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.menu button.active {
+  background: #1769aa;
+  color: white;
+}
+
+.panel {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  min-height: 120px;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  color: #8793a5;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media (min-width:600px) {
+  .info {
+    grid-template-columns: repeat(4,1fr);
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <h1>UniSpace 🎓</h1>
-    <p>منصتك الجامعية في مكان واحد</p>
-  </header>
+<header>
+  <div class="logo">🎓 UniSpace</div>
+  <p>منصتك الجامعية الذكية</p>
+</header>
 
-  <main>
-    <section class="welcome">
-      <h2>مرحباً بك في UniSpace</h2>
-      <p>تعلم، تابع محاضراتك، واطّلع على نتائجك بسهولة.</p>
-    </section>
+<main class="container">
 
-    <section class="features">
-      <div class="feature">📚<h3>المحاضرات</h3></div>
-      <div class="feature">📝<h3>الامتحانات</h3></div>
-      <div class="feature">📊<h3>النتائج</h3></div>
-      <div class="feature">📅<h3>الجدول الدراسي</h3></div>
-    </section>
-  </main>
+  <section class="welcome">
+    <h2>مرحباً بك في UniSpace 👋</h2>
+    <p>
+      بوابتك الجامعية لمتابعة المحاضرات
+      والمواد والامتحانات والنتائج في مكان واحد.
+    </p>
+  </section>
 
-  <footer>
-    UniSpace © 2026
-  </footer>
+  <h2 class="section-title">الخدمات الجامعية</h2>
+
+  <section class="info">
+    <div class="card">
+      <div class="emoji">📚</div>
+      <h3>المحاضرات</h3>
+      <p>تابع محاضراتك وموادك الدراسية.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">📝</div>
+      <h3>الامتحانات</h3>
+      <p>تعرف على مواعيد امتحاناتك.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">📊</div>
+      <h3>النتائج</h3>
+      <p>تابع درجاتك ومعدلك الدراسي.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">📅</div>
+      <h3>الجدول</h3>
+      <p>نظم مواعيد محاضراتك.</p>
+    </div>
+  </section>
+
+  <h2 class="section-title">استكشف المنصة</h2>
+
+  <nav class="menu">
+    <button class="active" onclick="showPage('home',this)">الرئيسية</button>
+    <button onclick="showPage('lectures',this)">المحاضرات</button>
+    <button onclick="showPage('exams',this)">الامتحانات</button>
+    <button onclick="showPage('results',this)">النتائج</button>
+  </nav>
+
+  <section class="panel" id="content">
+    أهلاً بك في الصفحة الرئيسية لمنصة UniSpace.
+    <br>
+    اختر أحد الأقسام أعلاه لاستكشافه.
+  </section>
+
+</main>
+
+<footer>
+  UniSpace © 2026 - جميع الحقوق محفوظة
+</footer>
+
+<script>
+function showPage(page,button) {
+
+  const content = document.getElementById("content");
+
+  const pages = {
+    home: "أهلاً بك في الصفحة الرئيسية لمنصة UniSpace.",
+    lectures: "📚 قسم المحاضرات<br>ستجد هنا المواد والمحاضرات الدراسية.",
+    exams: "📝 قسم الامتحانات<br>ستجد هنا جداول ومواعيد الامتحانات.",
+    results: "📊 قسم النتائج<br>ستجد هنا نتائجك ومعدلاتك الدراسية."
+  };
+
+  content.innerHTML = pages[page];
+
+  document.querySelectorAll(".menu button").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+}
+</script>
 
 </body>
 </html>
